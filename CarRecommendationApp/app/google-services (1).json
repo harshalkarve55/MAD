@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "713609572953",
+    "project_id": "kp-photo-app",
+    "storage_bucket": "kp-photo-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:713609572953:android:29af098a50564dd6bbf748",
+        "android_client_info": {
+          "package_name": "com.example.carrecommendationapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "713609572953-rfknb7aal4dmqbo68ohskcuf1lb2sfnd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAoHxZ9JIjiecPuqyMAzb4YTWS2YcdQR6o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "713609572953-rfknb7aal4dmqbo68ohskcuf1lb2sfnd.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:713609572953:android:daac234b48b2ed68bbf748",
+        "android_client_info": {
+          "package_name": "com.kpphoto.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "713609572953-rfknb7aal4dmqbo68ohskcuf1lb2sfnd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAoHxZ9JIjiecPuqyMAzb4YTWS2YcdQR6o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "713609572953-rfknb7aal4dmqbo68ohskcuf1lb2sfnd.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

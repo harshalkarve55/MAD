@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Premium Automotive Palette (Midnight & Azure) -->
+    <color name="colorPrimary">#3B82F6</color>
+    <color name="colorPrimaryVariant">#1D4ED8</color>
+    <color name="colorSecondary">#1E293B</color>
+    <color name="colorAccent">#60A5FA</color>
+
+    <color name="backgroundColor">#0F172A</color> <!-- Deep Navy -->
+    <color name="surfaceColor">#1E293B</color>     <!-- Slate Surface -->
+
+    <color name="textPrimary">#F8FAFC</color>      <!-- Off-White -->
+    <color name="textSecondary">#94A3B8</color>    <!-- Muted Slate -->
+    <color name="priceGreen">#22C55E</color>
+
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+</resources>

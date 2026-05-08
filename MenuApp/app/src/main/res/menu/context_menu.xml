@@ -1,0 +1,4 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/context1" android:title="Context Edit"/>
+    <item android:id="@+id/context2" android:title="Context Delete"/>
+</menu>
